@@ -43,5 +43,3 @@ As a **data analytics enthusiast**, the goal of this project is to:
 This project reflects a hands-on approach to **data visualization and analytics**, showcasing how business metrics can be effectively tracked and analyzed.
 
 ---
-
-## 📁 Project Structure
